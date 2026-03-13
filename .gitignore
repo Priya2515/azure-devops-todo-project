@@ -1,4 +1,3 @@
-.terraform/
-*.zip
-terraform.tfstate.backup
-terraform.tfstate
+echo "terraform/.terraform/" >> .gitignore
+echo "*.zip.zip" >> .gitignore
+echo "*.exe" >> .gitignore
